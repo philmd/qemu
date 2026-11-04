@@ -2118,6 +2118,7 @@ F: hw/isa/apm.c
 F: include/hw/isa/apm.h
 F: tests/unit/test-x86-topo.c
 F: tests/qtest/test-x86-cpuid-compat.c
+F: tests/qtest/usb-pc-default-test.c
 F: tests/functional/i386/test_tuxrun.py
 F: tests/functional/x86_64/test_linux_initrd.py
 F: tests/functional/x86_64/test_mem_addr_space.py
